@@ -1,0 +1,22 @@
+{
+  "spec": 1,
+  "name": "Meloso",
+  "description": "Meloso font pack for Valenced",
+  "authors": [
+    {
+      "name": "thepep94-pixel"
+    }
+  ],
+  "main": {
+    "ggsans-Normal": "https://githubusercontent.com",
+    "ggsans-Medium": "https://githubusercontent.com",
+    "ggsans-Semibold": "https://githubusercontent.com",
+    "ggsans-Bold": "https://githubusercontent.com",
+    "ggsans-ExtraBold": "https://githubusercontent.com",
+    "NotoSans-Normal": "https://githubusercontent.com",
+    "NotoSans-Medium": "https://githubusercontent.com",
+    "NotoSans-Semibold": "https://githubusercontent.com",
+    "NotoSans-Bold": "https://githubusercontent.com",
+    "NotoSans-ExtraBold": "https://githubusercontent.com"
+  }
+}
